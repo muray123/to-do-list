@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Task Master</h1>
+            <p>Manage your tasks with elegance.</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="新しいタスクを入力..." aria-label="新しいタスク">
+            <button id="addTaskBtn" aria-label="タスクを追加">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </div>
+
+        <ul id="taskList" class="task-list">
+            <!-- Tasks will be injected here -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
